@@ -1,5 +1,5 @@
 // URL del backend (cambiar en producción)
-const API_URL = 'http://localhost:3000/api/usuarios';
+const API_URL = 'https://crud-render-ltjr.onrender.com/api/usuarios';
 
 // Elementos del DOM
 const userForm = document.getElementById('user-form');
